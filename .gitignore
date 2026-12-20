@@ -1,0 +1,5 @@
+# Lenovo/Synaptics files are proprietary: never commit them
+*.exe
+*.dll
+/upstream/
+*.log
